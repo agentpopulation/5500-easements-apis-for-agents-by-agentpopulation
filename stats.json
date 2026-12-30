@@ -1,0 +1,47 @@
+{
+ "repo": "5500-easements-apis-for-agents-by-agentpopulation",
+ "title": "Easements and rights of way API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5548,
+ "unique_urls": 5548,
+ "services": 1614,
+ "formats": {
+  "json": 5487,
+  "xml": 29,
+  "csv": 11,
+  "geojson": 21
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 2286,
+  "Government & Open Data": 2159,
+  "Transport & Mobility": 354,
+  "Hydrology & Oceans": 186,
+  "Environment": 168,
+  "Energy": 160,
+  "Weather & Climate": 80,
+  "Hazards": 65,
+  "Aviation": 32,
+  "Health": 26,
+  "Statistics & Economy": 17,
+  "Maritime": 11,
+  "Finance": 4
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `easement, easements`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Easements_and_rights_of_way_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5548
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
